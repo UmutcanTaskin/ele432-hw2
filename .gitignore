@@ -1,0 +1,28 @@
+# Icarus Verilog
+*.vvp
+ctrl_sim
+*.out
+
+# Questa / ModelSim
+work/
+transcript
+vsim.wlf
+*.log
+modelsim.ini
+
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.sld
+*.qarlog
+*.smsg
+
+# OS
+.DS_Store
+Thumbs.db
